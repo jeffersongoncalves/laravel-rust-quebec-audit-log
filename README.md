@@ -2,6 +2,10 @@
 
 # Laravel Rust Quebec Audit Log
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-audit-log?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-audit-log/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-audit-log/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-audit-log/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-quebec-audit-log?style=flat-square)](LICENSE.md)
+
 Law 25 makes the enterprise responsible for protecting the personal information it holds (s. 3.1) and requires security measures that are reasonable given its sensitivity (s. 10). This crate keeps an audit trail of who viewed, changed, deleted or anonymized personal data for [Laravel for Rust](https://laravel.com/rust), over the fields declared on [laravel-rust-quebec](https://github.com/jeffersongoncalves/laravel-rust-quebec).
 
 - **Column names, never values:** the log doesn't copy the data it protects.
