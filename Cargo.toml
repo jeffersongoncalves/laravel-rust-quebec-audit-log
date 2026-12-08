@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-quebec-audit-log"
+name = "jeffersongoncalves-laravel-rust-quebec-audit-log"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,11 +8,14 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-audit-log"
 keywords = ["laravel", "quebec", "audit", "privacy", "log"]
 
+[lib]
+name = "laravel_rust_quebec_audit_log"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+jeffersongoncalves-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
 
 [dev-dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
-laravel-rust-quebec = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
+jeffersongoncalves-laravel-rust-quebec = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

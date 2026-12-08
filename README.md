@@ -22,8 +22,8 @@ Rust port of [jeffersongoncalves/laravel-quebec-audit-log](https://github.com/je
 
 ```toml
 [dependencies]
-laravel-rust-quebec = "0.1"
-laravel-rust-quebec-audit-log = "0.1"
+jeffersongoncalves-laravel-rust-quebec = "0.1"
+jeffersongoncalves-laravel-rust-quebec-audit-log = "0.1"
 ```
 
 ```rust
